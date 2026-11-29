@@ -1,0 +1,1 @@
+import{r as e}from"./framework-D_rUT4EX.js";var t=e();function n({href:e=``,...n}){let r=e.split(/[?#]/,1)[0],i=r.startsWith(`/`)&&!r.startsWith(`//`)&&!r.endsWith(`/`)&&!r.split(`/`).at(-1)?.includes(`.`);return(0,t.jsx)(`a`,{...n,href:i?`${r}/${e.slice(r.length)}`:e})}export{n as t};
